@@ -8,21 +8,20 @@ Steps to build and/or run the software:
 
 1. Open in Intellij
 2. Run using build in builder
-3.
+
 
 Instructions for using the software:
 
 1. After starting the program, input your decision as instructed
 2. Most input will be a number, but for the names and descriptions of tasks, you can use strings
-3.
+
 
 ## Development Environment
 
 To recreate the development environment, you need the following software and/or libraries with the specified versions:
 
 * Intellij with Kotlin
-*
-*
+
 
 ## Useful Websites to Learn More
 
@@ -38,5 +37,5 @@ The following items I plan to fix, improve, and/or add to this project in the fu
 
 * [ ] Give more use for points
 * [ ] Add a way to save to a file
-* [ ]
+
 
